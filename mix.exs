@@ -4,7 +4,7 @@ defmodule OpenPlaatoKeg.MixProject do
   def project do
     [
       app: :open_plaato_keg,
-      elixir: "~> 1.16",
+      elixir: "~> 1.18",
       version: application_version(),
       start_permanent: Mix.env() == :prod,
       releases: releases(),
@@ -41,10 +41,10 @@ defmodule OpenPlaatoKeg.MixProject do
 
   defp deps do
     [
-      {:thousand_island, "~> 1.3"},
-      {:bandit, "~> 1.0"},
-      {:plug, "~> 1.16"},
-      {:websock_adapter, "~> 0.5"},
+      {:thousand_island, "~> 1.6"},
+      {:bandit, "~> 1.15"},
+      {:plug, "~> 1.20"},
+      {:websock_adapter, "~> 0.7"},
       {:poison, "~> 6.0"},
       {:credo, "~> 1.7", only: [:dev, :ci], runtime: false},
       {:assert_value, "~> 0.1", only: [:dev, :test], runtime: false}
