@@ -1,11 +1,13 @@
-name: only-keg image (private)
+name: only-keg image
 
 # Builds the production image from the only-keg branch and pushes it to
 #   ghcr.io/wesenrog/open-plaato-keg-only-keg:only-keg       (the one div runs)
 #   ghcr.io/wesenrog/open-plaato-keg-only-keg:sha-<commit>   (to go back to)
-# The package is private; div pulls it with a read-only token. It is a separate
-# package from ghcr.io/wesenrog/open-plaato-keg, which master publishes and which
-# is public (a package that has been public cannot be made private again).
+# The package is public, like this repository (a package pushed with the
+# workflow's token takes the repository's visibility), so div pulls it without a
+# login. It holds only what the repository holds: the allow-list and the store
+# are mounted on div at run time. It is a separate package from
+# ghcr.io/wesenrog/open-plaato-keg, which master publishes.
 # Deploying is still done on div: ~/services/keg/setup.sh --pull.
 
 on:
