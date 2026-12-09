@@ -230,7 +230,7 @@ Sent to a connected keg unless noted. `503` if the keg is not connected.
 
 ## Development
 
-Requires the toolchain in [.tool-versions](.tool-versions) (Elixir 1.16 / OTP 26).
+Requires the toolchain in [.tool-versions](.tool-versions) (Elixir 1.18 / OTP 27).
 
 ```bash
 mix deps.get

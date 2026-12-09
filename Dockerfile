@@ -1,4 +1,6 @@
-FROM --platform=$TARGETPLATFORM elixir:1.16-alpine AS build
+# The two stages share one Alpine release: the release carries its own Erlang
+# runtime (include_erts), built against the build stage's libraries.
+FROM --platform=$TARGETPLATFORM elixir:1.18.6-otp-27-alpine AS build
 
 ENV ERL_FLAGS="+JPperf true"
 ENV MIX_ENV=prod
@@ -18,7 +20,7 @@ RUN mix release
 
 
 
-FROM --platform=$TARGETPLATFORM erlang:24-alpine
+FROM --platform=$TARGETPLATFORM alpine:3.24
 ENV LANG=en_US.UTF-8
 ENV LANGUAGE=en_US:en
 ENV LC_ALL=en_US.UTF-8

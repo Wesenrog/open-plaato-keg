@@ -31,7 +31,7 @@ server (`mix run --no-start local/keg_simulator.exs`).
 
 ## Required Toolchain
 
-Defined in `.tool-versions` (for asdf): Elixir 1.16.2-otp-26, Erlang 26.2.5.
+Defined in `.tool-versions` (for asdf): Elixir 1.18.6-otp-27, Erlang 27 (the Docker build uses `elixir:1.18.6-otp-27-alpine`).
 
 ## Architecture
 
